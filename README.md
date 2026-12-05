@@ -1,10 +1,10 @@
-# 大冰的小屋成都分舵 · 直播监控平台
+# 直播监控平台 · 大冰的小屋
 
 **第二式　｜　#大冰的小屋**
 
 小屋里唱到副歌时，观众留了一句「这段好听」。下播剪片时，怎样找回观众听到的那句歌词？这个桌面 Chrome 扩展把抖音、快手直播间的画面、声音、弹幕和观看指标对齐到同一场录像。点开下方的作品页，可以翻看五张小屋实拍，点选前奏、副歌和尾声，体验如何按录像时间找到切片位置。
 
-[打开作品介绍与交互示例](https://moosesuperer.github.io/cabin-live-recorder/) · [下载完整工具 ZIP](https://github.com/moosesuperer/cabin-live-recorder/archive/refs/heads/main.zip)
+[打开作品介绍与交互示例](https://moosesuperer.github.io/cabin-live-recorder/) · [下载「直播监控平台 · 大冰的小屋」浏览器扩展](https://github.com/moosesuperer/cabin-live-recorder/raw/refs/heads/main/直播监控平台（大冰的小屋）.zip)
 
 ![大冰的小屋成都分舵直播录制台，含小屋实拍、录制控制、直播数据及弹幕时间轴](docs/recorder.jpg)
 

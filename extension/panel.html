@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>直播录制工具</title>
+  <link rel="stylesheet" href="panel.css?v=cutout">
+  <script type="module" src="panel.js"></script>
+  <script type="module" src="gallery.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="mast"><span class="brand"><i aria-hidden="true"></i>直播录制台</span><span id="date"></span></div>
+      <h1>大冰的小屋成都分舵</h1>
+      <span class="seal"><img src="cabin-logo.webp?v=cutout" alt="大冰的小屋 · 成都铁像寺水街"></span>
+    </header>
+    <section class="album" aria-label="小屋相册">
+      <div class="prints">
+        <button class="print" type="button" aria-label="放大门前夜色"><img src="cabin-1.webp" alt="夜色里的小屋门头"><span>门前夜色</span></button>
+        <button class="print" type="button" aria-label="放大现场弹唱"><img src="cabin-2.webp" alt="两位歌手在小屋弹唱"><span>现场弹唱</span></button>
+        <button class="print" type="button" aria-label="放大小屋招牌"><img src="cabin-3.webp" alt="写着大冰的小屋的圆形灯牌"><span>小屋招牌</span></button>
+        <button class="print" type="button" aria-label="放大吧台灯影"><img src="cabin-4.webp" alt="桌灯旁的酒瓶和饮品"><span>吧台灯影</span></button>
+        <button class="print" type="button" aria-label="放大屋里一角"><img src="cabin-5.webp" alt="暖灯照着小桌和陈列架"><span>屋里一角</span></button>
+      </div>
+    </section>
+    <div class="deck">
+      <section class="card take" aria-label="本场录制">
+        <div class="row"><h2><span class="pip" aria-hidden="true"></span>录制时长</h2><span class="badge" id="state">待机</span></div>
+        <div class="time" id="time">00:00:00</div>
+        <div class="ruler" aria-hidden="true"></div>
+        <div id="source">等待直播间</div>
+      </section>
+      <section class="card controls" aria-label="录制操作">
+        <h2>录制操作</h2>
+        <div class="links" id="links" hidden>
+          <a href="https://live.douyin.com/" target="_blank" rel="noopener">抖音直播 <span aria-hidden="true">↗</span></a>
+          <a href="https://live.kuaishou.com/" target="_blank" rel="noopener">快手直播 <span aria-hidden="true">↗</span></a>
+        </div>
+        <button id="action" disabled><i aria-hidden="true"></i><span>正在连接</span></button>
+        <p id="notice" role="status"></p>
+      </section>
+    </div>
+    <section class="card stats" aria-label="直播数据">
+      <h2>直播数据</h2>
+      <div class="readings">
+        <div><span>在线人数</span><strong id="online">—</strong></div>
+        <div><span>本场点赞</span><strong id="likes">—</strong></div>
+        <div><span>累计观看</span><strong id="views">—</strong></div>
+      </div>
+    </section>
+    <section class="card chat">
+      <div class="row"><h2>弹幕时间轴</h2><span class="count"><b id="count">0</b> 条</span></div>
+      <p id="chat">开始录制后，新弹幕将带上录像时间。</p>
+    </section>
+    <footer><span><b>保存内容</b>录像 · 弹幕 CSV · 指标 CSV</span><button id="reveal" hidden>打开上次保存位置 ↗</button></footer>
+  </main>
+  <dialog class="viewer" aria-labelledby="photo-title">
+    <div class="viewer-bar"><span id="photo-title"></span><button type="button" class="close-photo" aria-label="关闭照片" autofocus>关闭 ×</button></div>
+    <img class="full-photo" alt="">
+  </dialog>
+</body>
+</html>
